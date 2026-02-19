@@ -1,2 +1,2 @@
 # Trend_Analysis
-stock market anaylisis
+stock market analysis
