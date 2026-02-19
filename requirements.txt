@@ -1,0 +1,11 @@
+streamlit
+pandas
+numpy
+yfinance
+plotly
+scipy
+tqdm
+scikit-learn
+datetime
+streamlit-aggrid
+torch
